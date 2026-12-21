@@ -1,3 +1,0 @@
-# Raspberry Pi OS: prefer OS packages to install the camera/GPIO/OpenCV stack.
-# Run: sudo apt install python3-tk python3-opencv opencv-data python3-numpy python3-picamera2 python3-gpiozero
-# No pip dependencies are required for the desktop demonstration (Tk is an OS package).

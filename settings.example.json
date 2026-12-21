@@ -1,0 +1,12 @@
+{
+  "hardware_calibrated": false,
+  "pump_pins": {"water": 17, "coffee": 27, "milk": 22},
+  "cup_pin": 23,
+  "safety_pin": 24,
+  "recognition_threshold": 50.0,
+  "recipes": {
+    "Black Coffee": {"water": 4.0, "coffee": 2.0},
+    "Milk Coffee": {"water": 3.0, "coffee": 2.0, "milk": 3.0},
+    "Extra Milk Coffee": {"water": 2.0, "coffee": 2.0, "milk": 5.0}
+  }
+}

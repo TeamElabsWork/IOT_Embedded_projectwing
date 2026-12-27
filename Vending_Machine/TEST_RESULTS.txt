@@ -1,0 +1,23 @@
+test_default_no_hardware (test_system.ConfigTests.test_default_no_hardware) ... ok
+test_duplicate_gpio_rejected (test_system.ConfigTests.test_duplicate_gpio_rejected) ... ok
+test_invalid_recipes (test_system.ConfigTests.test_invalid_recipes) ... ok
+test_deletion_cascades (test_system.DatabaseTests.test_deletion_cascades) ... ok
+test_demo_end_to_end (test_system.DatabaseTests.test_demo_end_to_end) ... ok
+test_demo_enrollment (test_system.DatabaseTests.test_demo_enrollment) ... ok
+test_enrollment_and_samples (test_system.DatabaseTests.test_enrollment_and_samples) ... ok
+test_guest_history_not_recorded (test_system.DatabaseTests.test_guest_history_not_recorded) ... ok
+test_prediction_frequency_and_recent_tie (test_system.DatabaseTests.test_prediction_frequency_and_recent_tie) ... ok
+test_profiles_are_isolated (test_system.DatabaseTests.test_profiles_are_isolated) ... ok
+test_reject_incomplete_enrollment (test_system.DatabaseTests.test_reject_incomplete_enrollment) ... ok
+test_concurrent_order_rejected (test_system.DispenseTests.test_concurrent_order_rejected) ... ok
+test_error_turns_all_outputs_off (test_system.DispenseTests.test_error_turns_all_outputs_off) ... ok
+test_interlock_open_before_start (test_system.DispenseTests.test_interlock_open_before_start) ... ok
+test_recipe_sequential (test_system.DispenseTests.test_recipe_sequential) ... ok
+test_stop_and_interlock_mid_cycle (test_system.DispenseTests.test_stop_and_interlock_mid_cycle) ... ok
+test_stable_identity (test_system.RecognitionTests.test_stable_identity) ... ok
+test_unknown_and_mixed_identity (test_system.RecognitionTests.test_unknown_and_mixed_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.069s
+
+OK
